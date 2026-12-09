@@ -1,0 +1,4 @@
+requests
+pyyaml
+google-play-scraper
+anthropic  # only needed for the `digest` command

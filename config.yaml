@@ -1,0 +1,33 @@
+# Competitors to track. iOS id = number in the apps.apple.com URL (idXXXXXXXX).
+# Android package = the ?id= value in the play.google.com URL.
+# Reviews are per storefront, so list every country you care about.
+
+defaults:
+  ios_countries: [us, gb, ae, my, sa]
+  android_countries: [us, gb, ae, my, sa]
+  android_lang: en
+  ios_max_pages: 10        # Apple's RSS feed stops at 10 pages (~500 reviews)
+  android_max_reviews: 500 # per country
+
+competitors:
+  - name: Wahed
+    ios_id: "1440724971"
+    android_package: com.wahed.mobile
+
+  - name: Betterment
+    ios_id: "393156562"
+    android_package: com.betterment
+    ios_countries: [us]
+    android_countries: [us]
+
+  - name: Moomoo
+    ios_id: "1440255819"
+    android_package: com.moomoo.trade
+    ios_countries: [us]
+    android_countries: [us]
+
+  - name: Sarwa
+    ios_id: "1554353496"
+    android_package: co.sarwa
+    ios_countries: [ae, us]
+    android_countries: [ae, us]

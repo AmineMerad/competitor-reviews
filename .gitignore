@@ -1,0 +1,8 @@
+venv/
+reviews.db
+reviews.csv
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
+.pytest_cache/
